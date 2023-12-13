@@ -38,6 +38,8 @@
 5. > Shade 	https://app.shadeprotocol.io/bridge	sIST/SILK & sBLD/SHD
 ## 6. Pools
 ### 1. Osmosis
+1. > IST / USDC (Noble) https://app.osmosis.zone/pool/1224 SuperCharged
+1. > IST / OSMO https://app.osmosis.zone/pool/1088 SuperFluid, SuperCharged
 1. > IST / OSMO	837	https://app.osmosis.zone/pool/837
 2. > DAI / CMST / IST	908	https://app.osmosis.zone/pool/908
 3. > ATOM / IST	838	https://app.osmosis.zone/pool/838
@@ -85,6 +87,10 @@
 7. > Umee borrow and lend IST https://app.umee.cc/#/markets
 8. > Mint and sell NFTs using IST on KREAd https://kread.app/
 9. > Onramp fiat to the Agoric chain in IST / BLD with https://kado.money
+## 15. IBC Transfers / Swaps
+1. > Keplr Send (Send button in Keplr Wallet pop-up)
+2. > IBC Fun https://ibc.fun/
+3. > Squid Router https://app.squidrouter.com/
 
 
 
