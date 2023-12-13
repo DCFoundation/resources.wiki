@@ -5,13 +5,14 @@
 1. > Parity Stability Module (PSM)	https://psm.inter.trade
 2. > Applications (Vaults)	https://app.inter.trade
 3. > Analytics	https://info.inter.trade	
-4. > Vault Dashboard - coming soon
+4. > Vault Dashboard - https://risk.gauntlet.xyz/protocols/inter
 ## 2. Documentation
 1. > Docs	https://docs.inter.trade
 2. > Source - Agoric Github	https://github.com/Agoric/agoric-sdk/tree/master/packages/inter-protocol
 3. > Inter Protocol Github	https://github.com/inter-protocol
 4. > Lite Paper	https://inter.trade/litepaper
 5. > Installing the Agoric SDK https://docs.agoric.com/guides/getting-started/
+6. > Agoric Chain Parameters https://bigdipper.live/agoric/params
 ## 3. Socials
 1. > Website	https://inter.trade
 2. > Twitter	https://twitter.com/inter_protocol
@@ -28,7 +29,7 @@
 13. > Vault Analytics	https://info.inter.trade/vaults?chain=mainnet&range=day
 14. > Reserve Analytics https://info.inter.trade/reserve?chain=mainnet&range=day
 ## 4. Marketing
-1. > Brand Book	https://company-240108.frontify.com/d/BBwv7ZQncLa3/guidelines#/basics/logo
+1. > Media Kit https://inter.trade/media-kit/
 ## 5. Exchanges
 1. > CoinList	https://pro.coinlist.co/trader/BLD-USD	BLDF, not IST listed
 2. > Crescent	https://app.crescent.network/farm?search=ist	
@@ -73,6 +74,7 @@
 1. > Stablecoins.wtf Dashboard	https://stablecoins.wtf/coins/inter-stable-token-ist
 2. > Keplr Agoric Dashboard	https://wallet.keplr.app/chains/agoric
 3. > Keplr App Explorer Dashboard https://wallet.keplr.app/explore
+4. > DeFiLlama Dashboard https://defillama.com/stablecoin/inter-stable-token
 ## 14. Partners
 1. > Agoric Smart Wallet	https://wallet.agoric.app/wallet/
 2. > Agoric Oracle Network	https://inter.trade/oracle-network
@@ -81,6 +83,8 @@
 5. > Omniflix	Use IST to pay for NFTs in OmniFlix Market https://omniflix.market./home
 6. > Calculated Finance: use IST for Dollar Cost Averaging (DCA) strategies https://calculated.fi/ 
 7. > Umee borrow and lend IST https://app.umee.cc/#/markets
+8. > Mint and sell NFTs using IST on KREAd https://kread.app/
+9. > Onramp fiat to the Agoric chain in IST / BLD with https://kado.money
 
 
 
