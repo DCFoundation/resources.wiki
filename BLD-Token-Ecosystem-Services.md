@@ -26,10 +26,10 @@
 - [Restake](https://restake.app/agoric)
 - [stake.agoric.com](https://stake.agoric.com/)
 6. Voting UIs
-- [Keplr] (https://wallet.keplr.app/chains/agoric?tab=governance)
-- [Bigdipper] (https://bigdipper.live/agoric/proposals)
-- [PingPub] (https://ping.pub/agoric/gov)
+- [Keplr](https://wallet.keplr.app/chains/agoric?tab=governance)
+- [Bigdipper](https://bigdipper.live/agoric/proposals)
+- [PingPub](https://ping.pub/agoric/gov)
 7. BLD Pools
-- [Crescent] (https://app.crescent.network/farm?search=bld)
-- [Osmosis] (https://app.osmosis.zone/pool/1104) Supercharged, Superfluid
-- [Shade] (https://app.shadeprotocol.io/swap/pools)
+- [Crescent](https://app.crescent.network/farm?search=bld)
+- [Osmosis](https://app.osmosis.zone/pool/1104) Supercharged, Superfluid
+- [Shade](https://app.shadeprotocol.io/swap/pools)
